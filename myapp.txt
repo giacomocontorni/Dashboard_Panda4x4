@@ -10,7 +10,7 @@
         ToggleButton:
             text: "OFF"
             on_state:
-                self.text = "ON" if self.state == "down" else "OFF"
+                self.text = "ON" if self.state == "down" else "SPENTO"
             # ID che serve per accedere al bottone dal codice Python
             id: tool1
             # Dimensione del font del testo
